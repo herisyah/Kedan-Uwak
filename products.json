@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1768905169,
+        "name": "baju",
+        "price": "1450000",
+        "category": "T-Shirt",
+        "image": "https:\/\/images.unsplash.com\/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&q=80&w=500",
+        "desc": "gyg"
+    },
+    {
+        "id": 1768969778,
+        "name": "tes",
+        "price": "1450.00",
+        "category": "Oleh-oleh",
+        "image": "https:\/\/images.unsplash.com\/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&q=80&w=500",
+        "desc": "jj"
+    },
+    {
+        "id": 1768973147,
+        "name": "tesoo",
+        "price": "1450.00",
+        "category": "Oleh-oleh",
+        "image": "https:\/\/images.unsplash.com\/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&q=80&w=500",
+        "desc": "jj"
+    },
+    {
+        "id": 1768973175,
+        "name": "Magnet Kulkas",
+        "price": "100",
+        "category": "Magnet-Kulkas",
+        "image": "https:\/\/images.unsplash.com\/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&q=80&w=500",
+        "desc": "asa"
+    },
+    {
+        "id": 1768973531,
+        "name": "Magnet Kulkas",
+        "price": "100",
+        "category": "Magnet-Kulkas",
+        "image": "https:\/\/images.unsplash.com\/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&q=80&w=500",
+        "desc": "asa"
+    }
+]
